@@ -1,5 +1,5 @@
 **📖 官方Wiki** 
-https://wiki.nextemby.com
+https://wiki.nextemby.com/nextfind
 <br>
 <br>
 
